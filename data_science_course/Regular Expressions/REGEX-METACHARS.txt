@@ -17,9 +17,9 @@ $        - End of string
 \B       - Not a word boundary
 
 Quantifiers:
-*        - 0 or more
-+        - 1 or more
-?        - 0 or 1
+*        - 0 or more (greedy)
++        - 1 or more (greedy)
+?        - 0 or 1 (lazy)
 {n}      - Exactly n times
 {n,}     - At least n times
 {n,m}    - Between n and m times
