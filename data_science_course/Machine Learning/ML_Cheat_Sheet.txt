@@ -1,0 +1,24 @@
+Machine Learning - Linear Regression Cheat Sheet
+-------------------------------------------------
+
+Linear Regression Equation:
+    Y = b0 + b1x1 + b2x2 + b3x3 + ... + bnxn
+    (n = number of independent variables)
+
+Simplified Equation (Simple Linear Regression):
+    Y = b0 + b1x1
+    or
+    Y = ax + b
+
+Use Case:
+    - Used to make simple predictions.
+
+Dependent & Independent Variables:
+    - Predictors = Independent Variables (x)
+    - Target = Dependent Variable (Y)
+
+Types of Linear Regression:
+    1. Simple Linear Regression:
+        - 1 Independent Variable (Predictor)
+    2. Multiple Linear Regression:
+        - 2 or more Independent Variables (Predictors)
